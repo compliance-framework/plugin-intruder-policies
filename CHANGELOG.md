@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/compliance-framework/plugin-intruder-policies/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#13](https://github.com/compliance-framework/plugin-intruder-policies/issues/13)) ([59f043d](https://github.com/compliance-framework/plugin-intruder-policies/commit/59f043def0388530a51dabf928c7e9d93f5dbde1))
+
 ## [0.1.2](https://github.com/compliance-framework/plugin-intruder-policies/compare/v0.1.1...v0.1.2) (2026-12-02)
 
 
