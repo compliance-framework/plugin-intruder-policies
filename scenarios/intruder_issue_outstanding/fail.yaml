@@ -1,0 +1,17 @@
+apiVersion: harness.ccf.dev/v1alpha1
+kind: Scenario
+metadata:
+  name: intruder_issue_outstanding-fail
+  description: The issue was fixed in one place, and still occurs in another
+extends: baseline
+state:
+  occurrence:
+    - key: TLS certificate expires soon/1001
+      merge:
+        target: www.example.com
+        display_address: www.example.com
+check:
+  id: intruder_issue_outstanding
+  outcome: fail
+  subject:
+    target: www.example.com

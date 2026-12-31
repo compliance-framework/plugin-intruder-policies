@@ -1,0 +1,28 @@
+{
+  "apiVersion": "harness.ccf.dev/v1alpha1",
+  "kind": "PolicyChecks",
+  "plugin": "plugin-intruder",
+  "repo": "plugin-intruder-policies",
+  "subjects": [
+    {
+      "type": "target",
+      "identityLabels": [
+        "target"
+      ],
+      "labels": [
+        "provider",
+        "intruder_type"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "intruder_issue_outstanding",
+      "package": "compliance_framework.intruder_issue_outstanding",
+      "subject": "target",
+      "violations": [
+        "issue_outstanding"
+      ]
+    }
+  ]
+}
