@@ -1,0 +1,20 @@
+apiVersion: harness.ccf.dev/v1alpha1
+kind: Scenario
+metadata:
+  name: intruder_issue_outstanding-unreadable
+  description: The issue is there, and the plugin may not read where it occurs
+extends: baseline
+state:
+  occurrence:
+    - key: TLS certificate expires soon/1001
+      merge:
+        target: www.example.com
+        display_address: www.example.com
+faults:
+  - { kind: status, op: issues_occurrences_list, status: 403 }
+check:
+  id: intruder_issue_outstanding
+  outcome: not-sent
+  agent: fails
+  subject:
+    target: www.example.com

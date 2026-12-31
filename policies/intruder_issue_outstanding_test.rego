@@ -23,7 +23,7 @@ test_violation_when_issue_outstanding if {
 	}
 
 	violations := policy.violation with input as inp
-	count(violations) == 1
+	{v.id | violations[v]} == {"issue_outstanding"}
 }
 
 test_violation_when_issue_resolved if {
@@ -76,5 +76,5 @@ test_violation_when_issue_outstanding_but_previously_resolved if {
 	}
 
 	violations := policy.violation with input as inp
-	count(violations) > 0
+	{v.id | violations[v]} == {"issue_outstanding"}
 }

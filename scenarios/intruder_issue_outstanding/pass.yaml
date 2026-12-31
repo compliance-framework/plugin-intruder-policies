@@ -1,0 +1,12 @@
+apiVersion: harness.ccf.dev/v1alpha1
+kind: Scenario
+metadata:
+  name: intruder_issue_outstanding-pass
+  description: The only issue of the target was fixed
+extends: baseline
+state: {}
+check:
+  id: intruder_issue_outstanding
+  outcome: pass
+  subject:
+    target: www.example.com
